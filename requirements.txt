@@ -1,0 +1,7 @@
+streamlit>=1.60
+pandas>=3.0
+numpy>=2.0
+yfinance>=1.5
+plotly>=6.0
+python-dateutil>=2.8
+statsmodels>=0.15
